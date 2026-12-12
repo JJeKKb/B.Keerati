@@ -1,8 +1,11 @@
 ---
 ---
-
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;700&display=swap");
 @import "{{ site.theme }}";
 
 .markdown-body > h1:first-child:has(> a) {
   display: none;
+}
+.markdown-body [lang="th"] {
+  font-family: "Noto Sans Thai", sans-serif;
 }
