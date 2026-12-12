@@ -1,3 +1,10 @@
+const favicon = document.querySelector('link[rel="icon"]')
+  ?? document.createElement("link");
+
+favicon.rel = "icon";
+favicon.type = "image/jpeg";
+favicon.href = "./IMG_2662%202.JPG";
+document.head.appendChild(favicon);
 const sidebar = document.querySelector("#profile-sidebar");
 
 if (sidebar) {
