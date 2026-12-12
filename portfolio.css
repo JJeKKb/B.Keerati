@@ -19,4 +19,19 @@ h1,h2{line-height:1.25}
 h1{margin:0 0 20px;font-size:2rem}
 h2{font-size:1.2rem;margin-top:28px}
 @media(max-width:680px){main{grid-template-columns:1fr;gap:24px;padding-top:24px}aside{border-right:0;border-bottom:1px solid #dddcd6;padding:0 0 12px}}
-
+.social-icons { display: flex; gap: 10px; }
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 5px;
+  color: white;
+  font: bold 18px Arial, sans-serif;
+  text-decoration: none;
+}
+.social-icons .linkedin-icon { background: #0a66c2; }
+.social-icons .researchgate-icon { background: #007865; }
+.researchgate-icon sup { font-size: 10px; align-self: flex-start; margin-top: 6px; }
