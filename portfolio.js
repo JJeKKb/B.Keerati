@@ -1,3 +1,26 @@
+const sidebar = document.querySelector("#profile-sidebar");
+
+if (sidebar) {
+  sidebar.innerHTML = `
+    <img class="portrait" alt="Keerati Buchatip"
+         width="144" height="144" hidden>
+    <p class="name">Keerati Buchatip</p>
+    <p lang="th">กีรติ บูชาทิพย์</p>
+    <p>Applied Mathematics<br>Mathematics Education</p>
+
+    <ul class="links social-icons">
+      <li>
+        <a class="linkedin-icon" href="https://www.linkedin.com/in/jjekkb/"
+           aria-label="LinkedIn" title="LinkedIn">in</a>
+      </li>
+      <li>
+        <a class="researchgate-icon"
+           href="https://www.researchgate.net/profile/Keerati-Buchatip-2"
+           aria-label="ResearchGate" title="ResearchGate">R<sup>G</sup></a>
+      </li>
+    </ul>
+  `;
+}
 const portrait = document.querySelector(".portrait");
 portrait.addEventListener("load", () => { portrait.hidden = false; });
 portrait.src = "./IMG_2662%202.JPG";
