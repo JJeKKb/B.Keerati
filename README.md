@@ -1,12 +1,9 @@
-# Keerati Buchatip 
-(<span lang="th">กีรติ บูชาทิพย์</span>)
-This is an almost official personal website
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Keerati Buchatip | Academic Homepage</title>
+  <title> Keerati Buchatip | Academic Homepage</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;700&display=swap">
   <style>
     * { box-sizing: border-box; }
@@ -69,11 +66,9 @@ This is an almost official personal website
 
       <ul class="profile-links">
         <!-- แทน URL แต่ละรายการด้วยลิงก์จริง แล้วนำเครื่องหมาย comment ออก
-        <li><a href="GOOGLE_SCHOLAR_URL">Google Scholar</a></li>
-        <li><a href="RESEARCHGATE_URL">ResearchGate</a></li>
-        <li><a href="LINKEDIN_URL">LinkedIn</a></li>
-        -->
-        <li><a href="https://github.com/JJeKKb">GitHub</a></li>
+        <ul class="profile-links">
+  <li><a href="https://www.linkedin.com/in/jjekkb/">LinkedIn</a></li>
+  <li><a href="https://www.researchgate.net/profile/Keerati-Buchatip-2">ResearchGate</a></li>
       </ul>
     </aside>
 
