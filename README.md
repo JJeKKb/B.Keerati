@@ -65,12 +65,12 @@
       <p class="fields">Applied Mathematics<br>Mathematics Education</p>
 
       <ul class="profile-links">
-        <!-- แทน URL แต่ละรายการด้วยลิงก์จริง แล้วนำเครื่องหมาย comment ออก
+       
         <ul class="profile-links">
   <li><a href="https://www.linkedin.com/in/jjekkb/">LinkedIn</a></li>
   <li><a href="https://www.researchgate.net/profile/Keerati-Buchatip-2">ResearchGate</a></li>
       </ul>
-    </aside>
+ 
 
     <article>
       <section id="about">
@@ -88,6 +88,4 @@
         </ul>
       </section>
     </article>
-  </main>
-</body>
-</html>
+ 
