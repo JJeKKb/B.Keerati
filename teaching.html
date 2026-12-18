@@ -1,30 +1,206 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teaching | Keerati Buchatip</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;700&display=swap">
-<link rel="stylesheet" href="./portfolio.css">
-<script src="./portfolio.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teaching | Keerati Buchatip</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="./portfolio.css">
+  <script src="./portfolio.js" defer></script>
+  <style>
+    .teaching { min-width: 0; }
+    .teaching section + section { margin-top: 2.5rem; }
+    .teaching h2 { color: #21665e; }
+    .course-list { padding-inline-start: 1.3rem; }
+    .course-list > li { margin-bottom: 0.9rem; }
+    .teaching-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.6rem;
+    }
+    .teaching-actions a,
+    .teaching-actions button {
+      border: 1px solid #21665e;
+      border-radius: 0.4rem;
+      background: transparent;
+      color: #21665e;
+      padding: 0.35rem 0.7rem;
+      font: inherit;
+      font-size: 0.875rem;
+      text-decoration: none;
+    }
+    .teaching-actions button { cursor: pointer; }
+    .teaching-actions button[aria-expanded="true"] {
+      background: #21665e;
+      color: white;
+    }
+    .teaching .work-panel {
+      margin-top: 0.75rem;
+      padding: 0.75rem 1rem;
+      background: #f1f4ef;
+      border-left: 3px solid #21665e;
+    }
+    .teaching .work-panel[hidden] { display: none; }
+    .review-sessions { padding-inline-start: 1.3rem; }
+    .review-sessions > li { margin-top: 0.9rem; }
+    .guest-lectures > li { margin-bottom: 0.75rem; }
+    .lecture-course { color: #515b57; }
+  </style>
 </head>
+
 <body>
-<header><div class="bar">
-<strong>Keerati Buchatip</strong>
-<nav aria-label="Main navigation">
-<a href="./index.html">About</a>
-<a href="./publications.html">Publications</a>
-<a href="./teaching.html" aria-current="page">Teaching</a>
-<a href="./others.html">Others</a>
-<a id="cv-link" href="./CV_Keerati.pdf" hidden>CV (PDF)</a>
-</nav>
-</div></header>
-<main>
-<aside id="profile-sidebar" aria-label="Profile"></aside>
-<article>
-<h1>Teaching</h1>
-<h2>Calculus teaching assistant</h2><ul><li>Calculus for Natural Sciences I and II, Chiang Mai University, 2023–2024</li><li>Calculus for Engineering I, Chiang Mai University, 2025</li></ul><h2>Mathematics lesson design</h2><p>My undergraduate research explored Lesson Study and Open Approach in mathematics education.</p>
-</article>
-</main>
+  <header>
+    <div class="bar">
+      <strong>Keerati Buchatip</strong>
+      <nav aria-label="Main navigation">
+        <a href="./index.html">About</a>
+        <a href="./publications.html">Research</a>
+        <a href="./teaching.html" aria-current="page">Teaching</a>
+        <a href="./others.html">Others</a>
+        <a id="cv-link" href="./CV_Keerati.pdf" hidden>CV (PDF)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <aside id="profile-sidebar" aria-label="Profile"></aside>
+
+    <article class="teaching">
+      <section aria-labelledby="teaching-assistant">
+        <h1 id="teaching-assistant">Teaching Assistant</h1>
+        <h2>Teaching Assistant Scholarship, Department of Mathematics, Faculty of Science, Chiang Mai University</h2>
+
+        <ul class="course-list">
+          <li>
+            <strong>206115 Calculus for Natural Science I</strong>
+            <span>(Semester 1/2023, 1/2024)</span>
+          </li>
+
+          <li>
+            <strong>206116 Calculus for Natural Science II</strong>
+            <span>(Semester 2/2023, 2/2024)</span>
+          </li>
+
+          <li>
+            <strong><a href="https://math.science.cmu.ac.th/206112/">206112 Calculus II</a></strong>
+            <span>(Semester 2/2023, 2/2024)</span>
+
+            <div class="teaching-actions">
+              <button type="button" aria-expanded="false" aria-controls="calculus-ii-materials">
+                Review Sessions and Materials
+              </button>
+            </div>
+
+            <div class="work-panel" id="calculus-ii-materials" hidden>
+              <div class="teaching-actions">
+                <a href="https://www.youtube.com/playlist?list=PLK7OV19_gQbz9SqmB_38wWlHsVSFDwlAi">YouTube Playlist</a>
+              </div>
+
+              <ul class="review-sessions">
+                <li>
+                  <strong>Midterm Review 1</strong>
+                  <div class="teaching-actions">
+                    <a href="https://www.youtube.com/live/kcx86zsq5FM?si=_xluzRfmxKeZIPDG">Video</a>
+                    <a href="https://drive.google.com/file/d/1HxnXOHkn0HhcDpavMlErZ3R7dZip804W/view">Lecture Notes</a>
+                  </div>
+                </li>
+
+                <li>
+                  <strong>Midterm Review 2</strong>
+                  <div class="teaching-actions">
+                    <a href="https://www.youtube.com/live/tmCHQTgAlpE?si=9GvZD3MPWhnTMQnK">Video</a>
+                    <a href="https://drive.google.com/file/d/1pt5_qrDaoe0o-Ds8LbRwN9ukEOdNZqLu/view">Review Handout</a>
+                    <a href="https://drive.google.com/file/d/1SU3pdEFgIu43y62iO4y-9R5AuRYInN2a/view">Lecture Notes</a>
+                  </div>
+                </li>
+
+                <li>
+                  <strong>Final Review 1</strong>
+                  <div class="teaching-actions">
+                    <a href="https://www.youtube.com/live/kk-cd7L7FD4?si=vnxbagIolZTBugCD">Video</a>
+                    <a href="https://cmu.to/calculusII-final-2-67">Review Handout</a>
+                    <a href="https://cmu.to/206112-Lecture-Note">Lecture Notes</a>
+                  </div>
+                </li>
+
+                <li>
+                  <strong>Final Review 2</strong>
+                  <div class="teaching-actions">
+                    <a href="https://www.youtube.com/watch?v=JvnRmRKRIcw&amp;list=PLK7OV19_gQbz9SqmB_38wWlHsVSFDwlAi&amp;index=4">Video</a>
+                    <a href="https://cmu.to/206112-finalsheet-1">Review Handout</a>
+                    <a href="https://cmu.to/206112-Lecture-Note-final2">Lecture Notes</a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </li>
+
+          <li>
+            <strong>206161 Calculus for Engineering I</strong>
+            <span>(Semester 1/2025)</span>
+
+            <div class="teaching-actions">
+              <button type="button" aria-expanded="false" aria-controls="engineering-calculus-materials">
+                Course Materials
+              </button>
+            </div>
+
+            <div class="work-panel" id="engineering-calculus-materials" hidden>
+              <div class="teaching-actions">
+                <a href="./116sheet.pdf">Handout (PDF)</a>
+                <a href="./116Lecturenote.pdf">Lecture Notes (PDF)</a>
+                <a href="./2566Answer.pdf">2023 Answer Key (PDF)</a>
+                <a href="./2565Answer.pdf">2022 Answer Key (PDF)</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="guest-lecture">
+        <h1 id="guest-lecture">Guest Lecture</h1>
+        <ul class="guest-lectures">
+          <li>
+            <strong>Students’ Conceptions of Mathematics in the Classroom</strong><br>
+            <span class="lecture-course">065120 Mathematical Problem Solving in School Level</span>
+          </li>
+          <li>
+            <strong>Nurturing Mathematics Classroom Culture</strong><br>
+            <span class="lecture-course">065332 Organizing Mathematical Learning in Elementary Level</span>
+          </li>
+          <li>
+            <strong>Introduction to Abstract Algebra from a School Mathematics Perspective</strong><br>
+            <span class="lecture-course">065212 Algebra in School Mathematics</span>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="practicum-internship">
+        <h1 id="practicum-internship">Practicum Internship</h1>
+
+        <h2>Grade 2</h2>
+        <p>During the COVID-19 pandemic, I used hands-on learning kits to support students’ independent learning and followed up on their progress online twice a week.</p>
+        <div class="teaching-actions">
+          <a href="https://drive.google.com/file/d/1Di4HktLfS9CsFn_ENHUb4VOvPtFYoi9k/view?usp=sharing">Learning Kit Resource 1</a>
+          <a href="https://drive.google.com/file/d/1JA9FB48U6x7y83jsErN0_g8rutGBaI6U/view?usp=sharing">Learning Kit Resource 2</a>
+        </div>
+
+        <h2>Grade 11</h2>
+      </section>
+    </article>
+  </main>
+
+  <script>
+    for (const button of document.querySelectorAll(".teaching-actions button[aria-controls]")) {
+      const panel = document.getElementById(button.getAttribute("aria-controls"));
+      if (!panel) continue;
+
+      button.addEventListener("click", () => {
+        panel.hidden = !panel.hidden;
+        button.setAttribute("aria-expanded", String(!panel.hidden));
+      });
+    }
+  </script>
 </body>
 </html>
