@@ -1,30 +1,250 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Publications | Keerati Buchatip</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;700&display=swap">
-<link rel="stylesheet" href="./portfolio.css">
-<script src="./portfolio.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Keerati Buchatip</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="./portfolio.css">
+  <script src="./portfolio.js" defer></script>
+  <style>
+    .research { min-width: 0; }
+    .research h2 { margin: 2rem 0 0.75rem; color: #21665e; }
+    .research h3 { font-size: 1.1rem; line-height: 1.4; margin: 0 0 0.35rem; }
+    .work { border-top: 1px solid #dddcd6; padding: 1rem 0; }
+    .work-authors, .work-venue { margin: 0.2rem 0; }
+    .work-authors u { text-underline-offset: 0.16em; }
+    .work-venue { color: #515b57; }
+    .work-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.65rem; }
+    .work-actions a, .work-actions button {
+      border: 1px solid #21665e;
+      border-radius: 0.4rem;
+      background: transparent;
+      color: #21665e;
+      padding: 0.3rem 0.7rem;
+      font: inherit;
+      font-size: 0.875rem;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .work-actions button[aria-expanded="true"] { background: #21665e; color: white; }
+    .work-panel { margin-top: 0.75rem; padding: 0.65rem 1rem; background: #f1f4ef; border-left: 3px solid #21665e; }
+    .work-panel p { margin: 0.35rem 0 0.8rem; }
+    .work-panel p:last-child { margin-bottom: 0.35rem; }
+    .work-panel pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
+  </style>
 </head>
 <body>
-<header><div class="bar">
-<strong>Keerati Buchatip</strong>
-<nav aria-label="Main navigation">
-<a href="./index.html">About</a>
-<a href="./publications.html" aria-current="page">Publications</a>
-<a href="./teaching.html">Teaching</a>
-<a href="./others.html">Others</a>
-<a id="cv-link" href="./CV_Keerati.pdf" hidden>CV (PDF)</a>
-</nav>
-</div></header>
-<main>
-<aside id="profile-sidebar" aria-label="Profile"></aside>
-<article>
-<h1>Publications</h1>
-<h2>Journal articles</h2><p><strong>Analysis of a Fourth-Order Conservative Compact Finite Difference Method for Benjamin–Bona–Mahony–Burgers Equation.</strong> <em>Mathematics</em>, 2026.</p><h2>Conference proceedings</h2><p><strong>Analysis of a Conservative Finite Difference Method for Burgers-type Equation.</strong> With Nattapol Ploymaklam. AMM 2025.</p>
-</article>
-</main>
+  <header>
+    <div class="bar">
+      <strong>Keerati Buchatip</strong>
+      <nav aria-label="Main navigation">
+        <a href="./index.html">About</a>
+        <a href="./publications.html" aria-current="page">Research</a>
+        <a href="./teaching.html">Teaching</a>
+        <a href="./others.html">Others</a>
+        <a id="cv-link" href="./CV_Keerati.pdf" hidden>CV (PDF)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <aside id="profile-sidebar" aria-label="Profile"></aside>
+
+    <article class="research">
+      <h1>Academic Research</h1>
+
+      <h2>Journal Articles and Conference Proceedings</h2>
+
+      <section class="work">
+        <h3>Direct Multimodal Grading of Image-Based Mathematics and Computing Responses: Rubric-Constrained Decisions and Cross-Model Selective Review</h3>
+        <p class="work-authors">Thapanapong Rukkanchanunt · Supanut Chaidee · Chinawat Isradisaikul · <u>Keerati Buchatip</u></p>
+        <p class="work-venue"><cite>Frontiers in Education, 2026</cite></p>
+
+        <div class="work-actions">
+          <button type="button" aria-expanded="false" aria-controls="work-1-abstract">Abstract</button>
+          <button type="button" aria-expanded="false" aria-controls="work-1-bibtex">BibTeX</button>
+          <a href="https://doi.org/10.3389/feduc.2026.1948818">HTML</a>
+        </div>
+
+        <div class="work-panel" id="work-1-abstract" hidden>
+          <p><strong>Introduction:</strong> Multimodal language models can inspect submission images directly, potentially bypassing a separate optical-character-recognition pipeline, but end-to-end grading still requires explicit decision rules and a defensible mechanism for human review.</p>
+          <p><strong>Methods:</strong> This retrospective study evaluates a two-stage workflow in authentic undergraduate mathematics and computing courses. In the first experiment, a model generated 922 analytic rubric criteria for 143 problems; instructors rated their immediate usability and completeness. In the second, GPT-4.1, Claude Sonnet 4.6, and Gemini 2.5 Pro graded anonymized handwritten or image-based responses using the same instructor-approved binary rubrics and JSON-constrained prompt. The analysis comprised 3,346 rubric decisions from 31 question units and 57 rubric items, stratified by question type, rubric type, course learning outcome (CLO), and course.</p>
+          <p><strong>Results:</strong> Individual-model agreement with instructor decisions ranged from 76.5% to 87.6%. Full-coverage majority agreement was 83.7%, below Gemini's 87.6%. With all unanswered outputs routed to review, complete unanimity selected 65.6% of decisions at 91.9% agreement (+8.2 percentage points relative to full-coverage majority), while retrospective majority agreement on referred decisions was 68.0% (-15.7 percentage points). All criteria were acceptance-eligible in 60.9% of submission-question responses. For reasoning-justification items, which occurred in a single six-part group assignment in Discrete Mathematics graded by one instructor, coverage was 84.1%, with award discrepancies in 14.1% of accepted decisions.</p>
+          <p><strong>Discussion:</strong> These findings support a supervised decision aid: referrals combine binary disagreements and incomplete outputs, while unanimity does not guarantee agreement with the instructor. Rubric decomposition makes decisions auditable; because the study lacks an undecomposed-prompt control, its causal effect on reliability remains unestablished.</p>
+        </div>
+
+        <div class="work-panel" id="work-1-bibtex" hidden>
+<pre><code>@article{10.3389/feduc.2026.1948818,
+  author = {Rukkanchanunt, Thapanapong and Chaidee, Supanut and Isradisaikul, Chinawat and Buchatip, Keerati},
+  title = {Direct multimodal grading of image-based mathematics and computing responses: rubric-constrained decisions and cross-model selective review},
+  journal = {Frontiers in Education},
+  volume = {11},
+  year = {2026},
+  url = {https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1948818},
+  doi = {10.3389/feduc.2026.1948818},
+  issn = {2504-284X}
+}</code></pre>
+        </div>
+      </section>
+
+      <section class="work">
+        <h3>Analysis of a Fourth-Order Conservative Compact Finite Difference Method for Benjamin–Bona–Mahony–Burgers Equation</h3>
+        <p class="work-authors">Morrakot Khebchareon · Nattapol Ploymaklam · Natchanan Prabhong · <u>Keerati Buchatip</u> · Supanut Chaidee</p>
+        <p class="work-venue"><cite>Mathematics, 2026</cite></p>
+
+        <div class="work-actions">
+          <button type="button" aria-expanded="false" aria-controls="work-2-abstract">Abstract</button>
+          <button type="button" aria-expanded="false" aria-controls="work-2-bibtex">BibTeX</button>
+          <a href="https://doi.org/10.3390/math14132440">HTML</a>
+        </div>
+
+        <div class="work-panel" id="work-2-abstract" hidden>
+          <p>This study presents a fourth-order implicit compact finite difference scheme for the Benjamin–Bona–Mahony–Burgers (BBMB) equation, a nonlinear long-wave equation describing the dynamics of various wave phenomena. By employing an order-reduction framework via an auxiliary variable, we construct a compact difference scheme that yields a nonlinear algebraic system with a narrowly banded structure. Because the continuous BBMB model is governed by an underlying conservation law, the proposed numerical method is designed to preserve this structural property in the discrete sense. The discrete conservation, boundedness, and unique solvability of the scheme are firmly established, and an optimal discrete maximum norm error estimate is derived. Finally, comprehensive numerical experiments are conducted to validate both the conservative properties and the theoretical order of accuracy of the proposed scheme.</p>
+        </div>
+
+        <div class="work-panel" id="work-2-bibtex" hidden>
+<pre><code>@article{math14132440,
+  author = {Khebchareon, Morrakot and Ploymaklam, Nattapol and Prabhong, Natchanan and Buchatip, Keerati and Chaidee, Supanut},
+  title = {Analysis of a Fourth-Order Conservative Compact Finite Difference Method for Benjamin–Bona–Mahony–Burgers Equation},
+  journal = {Mathematics},
+  volume = {14},
+  year = {2026},
+  number = {13},
+  article-number = {2440},
+  url = {https://www.mdpi.com/2227-7390/14/13/2440},
+  issn = {2227-7390},
+  doi = {10.3390/math14132440}
+}</code></pre>
+        </div>
+      </section>
+
+      <section class="work">
+        <h3>Analysis of a Conservative Finite Difference Method for Burgers-type Equation</h3>
+        <p class="work-authors"><u>Keerati Buchatip</u> · Nattapol Ploymaklam</p>
+        <p class="work-venue"><cite>Proceedings of the 29th Annual Meeting in Mathematics 2025 (AMM 2025), 344–356</cite></p>
+
+        <div class="work-actions">
+          <button type="button" aria-expanded="false" aria-controls="work-3-abstract">Abstract</button>
+          <a href="https://drive.google.com/file/d/1Miji9Qn6348Hk7PLOus3HN-mqFJBM_-C/view">Full Proceedings</a>
+          <a href="./TSMedKeerati.pdf" data-local-pdf="./TSMedKeerati.pdf" hidden>Paper</a>
+        </div>
+
+        <div class="work-panel" id="work-3-abstract" hidden>
+          <p>We are interested in designing a finite difference method for solving Burgers-type equations describing various phenomena such as shock wave theory, mathematical modeling of turbulent fluids, and continuous stochastic processes. Examples of Burgers-type equations include Burgers’ equation, Burgers-Huxley equation, and Burgers-Fisher equation. In this work, we use the Burgers-Fisher equation as a case study. The equation describes phenomena in fluid dynamics, heat conduction, shock wave formation, thermodynamics, fiber optics, etc. The analytical solution of this equation preserves energy, so we propose a second-order implicit finite difference scheme that conserves energy in a discrete sense. Numerical experiments are performed to verify the accuracy with respect to temporal and spatial variables. The results also confirm the discrete conservation of energy.</p>
+        </div>
+      </section>
+
+      <h2>Conference Presentations</h2>
+
+      <section class="work">
+        <h3>The Initial Approximation Idea in the Mathematization Process of Problem-Solving-Based Mathematics Textbooks: A Case Study of Learning Number and Operation</h3>
+        <p class="work-authors"><u>Keerati Buchatip</u> · Jensamut Saengpun</p>
+        <p class="work-venue"><cite>The 12th Annual Conference of the Thailand Society of Mathematics Education, 2026</cite></p>
+
+        <div class="work-actions">
+          <button type="button" aria-expanded="false" aria-controls="work-4-abstract">Abstract</button>
+        </div>
+
+        <div class="work-panel" id="work-4-abstract" hidden>
+          <p>Mathematization is the process of organizing experience using mathematical methods. Approximation plays an important role in representing real-world situations through numerical methods. However, the idea of approximation in Isoda and Katagiri’s (2012) framework has yet to be systematically examined in textbooks from the perspective of school mathematics.</p>
+          <p>This study investigated how the idea of approximation first emerges in the mathematization process in Grade 1 lessons on number and operations in a Japanese problem-solving-based mathematics textbook published by Gakko Tosho. The study used content analysis and presented a descriptive analysis informed by Isoda’s (2018) framework for mathematization, with particular attention to the idea of approximation.</p>
+          <p>The analysis identified approximation as an early entry point to mathematization, appearing before other forms of mathematical thinking in the textbook. Two forms stood out: approximation by comparing and approximation in operations. Approximation can help students develop quantitative understanding before they encounter more complex mathematical ideas or methods. The findings illustrate how approximation can support mathematization from the primary grades and connect numerical approaches with real-world situations students can imagine and understand.</p>
+        </div>
+      </section>
+
+      <section class="work">
+        <h3>How the Idea of Approximation Serves as a Bridge of Mathematization: From Early Number Learning in Problem-Solving-Based Textbooks to Numerical Methods in Mathematical Modeling</h3>
+        <p class="work-authors"><u>Keerati Buchatip</u> · Jensamut Saengpun</p>
+        <p class="work-venue"><cite>International Society for Mathematics and Science Education (ISMSE), 2025</cite></p>
+
+        <div class="work-actions">
+          <button type="button" aria-expanded="false" aria-controls="work-5-abstract">Abstract</button>
+        </div>
+
+        <div class="work-panel" id="work-5-abstract" hidden>
+          <p>The process of mathematization, which transforms real-world experiences into mathematical structures through the reorganization of experience using mathematical methods proposed by Isoda (2018), is a key mechanism linking school mathematics as the object of mathematization and advanced mathematical modeling as the result of mathematization. Within this continuum, the approximation process serves as a bridge, supporting transitions from the intuitive idea of approximation. However, the perspective on this idea at its initial stage has never been revealed.</p>
+          <p>This study aims to examine how the idea of approximation evolves across two domains: (1) early number learning through problem-solving-based elementary mathematics textbooks, particularly the Grade 1 mathematics textbook published by Gakko Tosho, which aligns with the problem-solving approach that encourages students to imagine and construct understanding as proposed by Inprasitha (2022), Isoda (2018), and Realistic Mathematics Education theory of Hans Freudenthal; and (2) approximation techniques used in numerical methods for mathematical modeling. The theoretical framework integrates Isoda’s (2018) theory of mathematization, the notion of mathematical thinking proposed by Isoda and Katagiri (2012), and the perspectives of RME by Hans Freudenthal.</p>
+          <p>This study employs a qualitative content analysis of school mathematics textbooks and modeling exemplars. The data sources include early-grade textbooks focusing on the chapters on numbers and operations, and university-level examples of numerical approximation schemes used in mathematical modeling.</p>
+          <p>The findings highlight that approximation in early mathematics begins with intuitive activities such as comparing, estimating, and composing numbers through problem situations. These activities invite students to explore quantities represented by numbers and to construct meaning through students’ approximation ideas as a bridge. In higher mathematics, the same underlying idea reappears in algorithmic form, where approximation is formalized within numerical methods for computational modeling. This evolution shows that the process of initiating students’ ideas through approximation follows a similar logic across levels from intuitive estimation of students to formal numerical computation. The study presents that the idea of approximation, as a form of mathematization, evolves from intuitive reasoning to systematic numerical modeling, providing a coherent framework that bridges foundational mathematics with mathematical modeling.</p>
+        </div>
+      </section>
+
+      <h2>Research Projects</h2>
+
+      <section class="work">
+        <h3>Analysis of a conservative finite difference method for Burgers-type equation</h3>
+        <p class="work-authors"><u>Keerati Buchatip</u></p>
+        <p class="work-venue"><cite>Master’s thesis, Chiang Mai University, 2025</cite></p>
+
+        <div class="work-actions">
+          <button type="button" aria-expanded="false" aria-controls="work-6-abstract">Abstract</button>
+          <button type="button" aria-expanded="false" aria-controls="work-6-bibtex">BibTeX</button>
+          <a href="https://cmudc.library.cmu.ac.th/frontend/Info/item/dc:190582">HTML</a>
+        </div>
+
+        <div class="work-panel" id="work-6-abstract" hidden>
+          <p>In this thesis, we are interested in designing a finite difference method for solving Burgers-type equations describing various phenomena such as shock wave theory, mathematical modeling of turbulent fluids, and continuous stochastic processes. Examples of Burgers-type equations include Burgers' equation, Burgers-Huxley equation, and Burgers-Fisher equation. In this work, we use the Burgers-Fisher equation as a case study. The equation describes natural phenomena in fluid dynamics, heat conduction, shock wave formation, thermodynamics, and fiber optics. The analytical solution of this equation preserves energy. Therefore, we propose a second-order implicit finite difference scheme that conserves energy in a discrete sense. Numerical experiments are performed to verify the accuracy with respect to temporal and spatial variables. The results also confirm the discrete conservation of energy.</p>
+        </div>
+
+        <div class="work-panel" id="work-6-bibtex" hidden>
+<pre><code>@mastersthesis{buchatip2025burgers,
+  author = {Buchatip, Keerati},
+  title = {Analysis of a conservative finite difference method for {Burgers}-type equation},
+  school = {Chiang Mai University},
+  year = {2025},
+  url = {https://cmudc.library.cmu.ac.th/frontend/Info/item/dc:190582}
+}</code></pre>
+        </div>
+      </section>
+
+      <section class="work">
+        <h3>Designing Mathematics Learning Activities Connecting Polyhedral Geometry with Lanna Lantern-Making and Local Community Knowledge</h3>
+        <p class="work-venue"><cite>The Center for Research on Inequality Reduction and Social Opportunity Advancement (CRIRSA), Faculty of Education, Chiang Mai University</cite></p>
+
+        <div class="work-actions">
+          <a href="./Lanna.pdf" data-local-pdf="./Lanna.pdf" hidden>Report</a>
+        </div>
+      </section>
+
+      <section class="work">
+        <h3>Phase Transitions in Schloegl’s Second Model for Autocatalysis of Higher-Order Triplet Approximation on Bethe Lattice</h3>
+        <p class="work-authors"><u>Keerati Buchatip</u></p>
+        <p class="work-venue"><cite>Taiwan Experience Education Program (TEEP 2025) internship report, National Chung Cheng University, Chiayi, Taiwan</cite></p>
+
+        <div class="work-actions">
+          <button type="button" aria-expanded="false" aria-controls="work-8-abstract">Abstract</button>
+          <a href="https://drive.google.com/file/d/1xwmjXzoGqbhbtkWswdCE4-Gq3qzTSKoY/view">Report</a>
+        </div>
+
+        <div class="work-panel" id="work-8-abstract" hidden>
+          <p>In this report, we investigate higher-order approximations in Schloegl’s second model. The model describes a nonequilibrium stochastic process involving spontaneous particle annihilation and autocatalytic particle creation at empty sites with n ≥ 2 occupied neighbors. The particle creation rate for exactly L occupied neighbors is defined as n(n − 1)/[z(z − 1)], where M denotes the lattice coordination number. We analyze this model on a Bethe lattice and formulate heterogeneous hierarchical master equations in the form of triplets using the Kirkwood approximation, resulting in six nonlinear master equations under a homogeneous state. Numerical experiments are carried out using Newton’s method with a tolerance of ε = 10¹² to demonstrate the steady-state behavior associated with spontaneous particle annihilation at rate p in the triplet approximation.</p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <script>
+    for (const button of document.querySelectorAll(".work-actions button")) {
+      const panel = document.getElementById(button.getAttribute("aria-controls"));
+      button.addEventListener("click", () => {
+        panel.hidden = !panel.hidden;
+        button.setAttribute("aria-expanded", String(!panel.hidden));
+      });
+    }
+
+    if (location.protocol !== "file:") {
+      for (const link of document.querySelectorAll("[data-local-pdf]")) {
+        fetch(link.dataset.localPdf, { method: "HEAD" })
+          .then((response) => {
+            if (response.ok && response.headers.get("content-type")?.includes("application/pdf")) {
+              link.href = link.dataset.localPdf;
+              link.hidden = false;
+            }
+          })
+          .catch(() => {});
+      }
+    }
+  </script>
 </body>
 </html>
