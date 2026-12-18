@@ -145,7 +145,7 @@
 
         <div class="work-actions">
           <button type="button" aria-expanded="false" aria-controls="work-4-abstract">Abstract</button>
-          <a href="./TSMedKeerati.pdf" data-local-pdf="./TSMedKeerati.pdf" hidden>PDF</a>
+          <a href="./TSMed12Keerati.pdf" data-local-pdf="./TSMed12Keerati.pdf" hidden>PDF</a>
         </div>
 
         <div class="work-panel" id="work-4-abstract" hidden>
@@ -233,8 +233,9 @@
   </main>
 
   <script>
-    for (const button of document.querySelectorAll(".work-actions button")) {
+    for (const button of document.querySelectorAll(".work-actions button[aria-controls]")) {
       const panel = document.getElementById(button.getAttribute("aria-controls"));
+      if (!panel) continue;
 
       button.addEventListener("click", () => {
         panel.hidden = !panel.hidden;
@@ -246,7 +247,8 @@
       for (const link of document.querySelectorAll("[data-local-pdf]")) {
         fetch(link.dataset.localPdf, { method: "HEAD" })
           .then((response) => {
-            if (response.ok && response.headers.get("content-type")?.includes("application/pdf")) {
+            const contentType = response.headers.get("content-type") || "";
+            if (response.ok && contentType.includes("application/pdf")) {
               link.href = link.dataset.localPdf;
               link.hidden = false;
             }
@@ -254,33 +256,33 @@
           .catch(() => {});
       }
     }
-<script>
-  for (const panel of document.querySelectorAll('.work-panel[id$="-bibtex"]')) {
-    const code = panel.querySelector("pre code");
-    if (!code) continue;
 
-    const actions = document.createElement("div");
-    actions.className = "work-actions";
+    for (const panel of document.querySelectorAll('.work-panel[id$="-bibtex"]')) {
+      const code = panel.querySelector("pre code");
+      if (!code) continue;
 
-    const button = document.createElement("button");
-    button.type = "button";
-    button.textContent = "Copy BibTeX";
+      const actions = document.createElement("div");
+      actions.className = "work-actions";
 
-    const status = document.createElement("span");
-    status.setAttribute("role", "status");
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = "Copy BibTeX";
 
-    actions.append(button, " ", status);
-    panel.prepend(actions);
+      const status = document.createElement("span");
+      status.setAttribute("role", "status");
 
-    button.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(code.textContent.trim());
-        status.textContent = "Copied!";
-      } catch {
-        status.textContent = "Could not copy. Select and copy the BibTeX below.";
-      }
-    });
-  }
-</script>
+      actions.append(button, status);
+      panel.prepend(actions);
+
+      button.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(code.textContent.trim());
+          status.textContent = "Copied!";
+        } catch {
+          status.textContent = "Could not copy. Select and copy the BibTeX below.";
+        }
+      });
+    }
+  </script>
 </body>
 </html>
