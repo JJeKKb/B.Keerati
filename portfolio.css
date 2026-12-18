@@ -43,3 +43,29 @@ h2{font-size:1.2rem;margin-top:28px}
 .social-icons .linkedin-icon { background: #0a66c2; }
 .social-icons .researchgate-icon { background: #007865; }
 .researchgate-icon sup { font-size: 10px; align-self: flex-start; margin-top: 6px; }
+@media (max-width: 680px) {
+  .bar {
+    flex-wrap: nowrap;
+    gap: 12px;
+    padding-inline: 16px;
+  }
+
+  .bar > strong {
+    flex-shrink: 0;
+    white-space: nowrap;
+    font-size: 0.875rem;
+  }
+
+  .bar > nav {
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 12px;
+    font-size: 0.875rem;
+  }
+
+  .bar > nav > a {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+}
