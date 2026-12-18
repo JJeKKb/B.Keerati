@@ -1,30 +1,127 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Others | Keerati Buchatip</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;700&display=swap">
-<link rel="stylesheet" href="./portfolio.css">
-<script src="./portfolio.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Others | Keerati Buchatip</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="./portfolio.css">
+  <script src="./portfolio.js" defer></script>
+  <style>
+    .others { min-width: 0; }
+    .others section + section { margin-top: 2.5rem; }
+    .others h2 { margin: 1.75rem 0 0.75rem; color: #21665e; }
+    .others h3 { margin: 0 0 0.35rem; font-size: 1.1rem; line-height: 1.4; }
+    .other-entry { border-top: 1px solid #dddcd6; padding: 0.9rem 0; }
+    .other-entry p, .other-entry ul { margin: 0.35rem 0 0.65rem; }
+    .entry-meta { color: #515b57; }
+    .other-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .other-actions a {
+      border: 1px solid #21665e;
+      border-radius: 0.4rem;
+      padding: 0.3rem 0.7rem;
+      font-size: 0.875rem;
+      text-decoration: none;
+    }
+    .other-actions a:hover { text-decoration: underline; }
+    .skills-list { padding-inline-start: 1.3rem; }
+    .skills-list > li + li { margin-top: 0.75rem; }
+    .skills-list ul { margin-top: 0.3rem; }
+  </style>
 </head>
+
 <body>
-<header><div class="bar">
-<strong>Keerati Buchatip</strong>
-<nav aria-label="Main navigation">
-<a href="./index.html">About</a>
-<a href="./publications.html">Publications</a>
-<a href="./teaching.html">Teaching</a>
-<a href="./others.html" aria-current="page">Others</a>
-<a id="cv-link" href="./CV_Keerati.pdf" hidden>CV (PDF)</a>
-</nav>
-</div></header>
-<main>
-<aside id="profile-sidebar" aria-label="Profile"></aside>
-<article>
-<h1>Others</h1>
-<h2>International research internship</h2><p>TEEP Science Internship, National Chung Cheng University, Taiwan, August–November 2025.</p><h2>AI-assisted assessment</h2><p>I have contributed to research on rubric-based assessment of students’ work and agreement between human and AI scoring in undergraduate courses.</p>
-</article>
-</main>
+  <header>
+    <div class="bar">
+      <strong>Keerati Buchatip</strong>
+      <nav aria-label="Main navigation">
+        <a href="./index.html">About</a>
+        <a href="./publications.html">Research</a>
+        <a href="./teaching.html">Teaching</a>
+        <a href="./others.html" aria-current="page">Others</a>
+        <a id="cv-link" href="./CV_Keerati.pdf" hidden>CV (PDF)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <aside id="profile-sidebar" aria-label="Profile"></aside>
+
+    <article class="others">
+      <h1>Others</h1>
+
+      <section aria-labelledby="academic-workshops">
+        <h2 id="academic-workshops">Academic Workshops</h2>
+
+        <div class="other-entry">
+          <h3>Introduction to GeoGebra Workshop</h3>
+          <p class="entry-meta">Workshop speaker · Grade 10 · Tawangphapittayakom School</p>
+          <p>Led an introductory GeoGebra workshop for Grade 10 students, demonstrating how to use geometric tools to construct figures and explore geometric concepts.</p>
+          <div class="other-actions">
+            <a href="./Geogebra.pdf">Workshop Materials (PDF)</a>
+          </div>
+        </div>
+
+        <div class="other-entry">
+          <h3>Vector and Calculus Workshop for Teachers</h3>
+          <p class="entry-meta">Assistant speaker · April 2024</p>
+          <ul>
+            <li>Supported a workshop that introduced mathematics teachers to using GeoGebra to connect calculus concepts with real-world problems in the natural sciences.</li>
+            <li>Assisted participants in using GeoGebra to model population growth and radioactive decay through exponential functions and to explore rates of change.</li>
+          </ul>
+          <div class="other-actions">
+            <a href="https://www.facebook.com/share/p/16hCwUvzwb/">Workshop Post</a>
+          </div>
+        </div>
+
+        <div class="other-entry">
+          <h3>Fun with GeoGebra Workshop</h3>
+          <p class="entry-meta">Assistant speaker</p>
+          <p>Assisted in delivering a workshop for school teachers focused on introducing GeoGebra as a tool for mathematics instruction.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="activities">
+        <h2 id="activities">Activities</h2>
+
+        <div class="other-entry">
+          <h3>Urban Mobility Solution Ride Sharing Project</h3>
+          <p>Received the second honorable mention in the Beyond Coding program, organized in collaboration with EVme Plus Co., Ltd.</p>
+          <div class="other-actions">
+            <a href="https://www.math.science.cmu.ac.th/news-detail.php?id=322">Department News</a>
+          </div>
+        </div>
+
+        <div class="other-entry">
+          <h3>21st Thailand Mathematics Olympiad</h3>
+          <p>Served as emcee for the closing ceremony.</p>
+          <div class="other-actions">
+            <a href="https://www.facebook.com/photo/?fbid=358110917279358&amp;set=pcb.358113423945774&amp;locale=th_TH">Event Photo</a>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="skills">
+        <h2 id="skills">Skills</h2>
+        <ul class="skills-list">
+          <li>
+            <strong>Computer Languages &amp; Documents</strong><br>
+            Python, MATLAB, Microsoft Office, and LaTeX
+          </li>
+          <li>
+            <strong>Languages</strong>
+            <ul>
+              <li>Thai (native)</li>
+              <li>
+                English (CEFR B2 equivalent)<br>
+                TOEFL iBT score of 4.0/6.0 (80/120)<br>
+                <em>Valid through 2028</em>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+    </article>
+  </main>
 </body>
 </html>
