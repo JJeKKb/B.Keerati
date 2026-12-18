@@ -11,7 +11,15 @@ main{display:grid;grid-template-columns:235px minmax(0,1fr);gap:48px;padding-top
 aside{border-right:1px solid #dddcd6;padding-right:20px}
 aside p{margin:.4em 0}
 .name{font-size:1.35rem;font-weight:700}
-.portrait{display:block;width:144px;aspect-ratio:1;object-fit:cover;border-radius:14px;margin-bottom:14px}
+.portrait {
+  display: block;
+  width: 144px;
+  height: 144px;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
 .portrait[hidden],a[hidden]{display:none}
 .links{list-style:none;padding:0}
 .links li{margin-block:6px}
