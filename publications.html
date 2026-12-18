@@ -254,6 +254,33 @@
           .catch(() => {});
       }
     }
-  </script>
+<script>
+  for (const panel of document.querySelectorAll('.work-panel[id$="-bibtex"]')) {
+    const code = panel.querySelector("pre code");
+    if (!code) continue;
+
+    const actions = document.createElement("div");
+    actions.className = "work-actions";
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = "Copy BibTeX";
+
+    const status = document.createElement("span");
+    status.setAttribute("role", "status");
+
+    actions.append(button, " ", status);
+    panel.prepend(actions);
+
+    button.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(code.textContent.trim());
+        status.textContent = "Copied!";
+      } catch {
+        status.textContent = "Could not copy. Select and copy the BibTeX below.";
+      }
+    });
+  }
+</script>
 </body>
 </html>
