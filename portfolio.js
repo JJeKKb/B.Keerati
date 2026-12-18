@@ -37,4 +37,29 @@ if (location.protocol !== "file:") {
     cv.hidden = !response.ok;
   }).catch(() => {});
 }
+@media (max-width: 680px) {
+  .bar {
+    flex-wrap: nowrap;
+    gap: 12px;
+    padding-inline: 16px;
+  }
 
+  .bar > strong {
+    flex-shrink: 0;
+    white-space: nowrap;
+    font-size: 0.875rem;
+  }
+
+  .bar > nav {
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 12px;
+    font-size: 0.875rem;
+  }
+
+  .bar > nav > a {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+}
