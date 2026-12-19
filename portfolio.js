@@ -3,7 +3,7 @@ const favicon = document.querySelector('link[rel="icon"]')
 
 favicon.rel = "icon";
 favicon.type = "image/jpeg";
-favicon.href = "./IMG_2662%202.JPG";
+favicon.href = "./favicon.png";
 document.head.appendChild(favicon);
 const sidebar = document.querySelector("#profile-sidebar");
 
