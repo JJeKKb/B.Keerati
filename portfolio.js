@@ -37,4 +37,8 @@ if (location.protocol !== "file:") {
     cv.hidden = !response.ok;
   }).catch(() => {});
 }
-
+const analyticsScript = document.createElement("script");
+analyticsScript.src = "https://gc.zgo.at/count.js";
+analyticsScript.async = true;
+analyticsScript.dataset.goatcounter = "https://YOURCODE.goatcounter.com/count";
+document.head.appendChild(analyticsScript);
