@@ -40,5 +40,5 @@ if (location.protocol !== "file:") {
 const analyticsScript = document.createElement("script");
 analyticsScript.src = "https://gc.zgo.at/count.js";
 analyticsScript.async = true;
-analyticsScript.dataset.goatcounter = "https://YOURCODE.goatcounter.com/count";
+analyticsScript.dataset.goatcounter = "https://jjekkb.goatcounter.com/count";
 document.head.appendChild(analyticsScript);
